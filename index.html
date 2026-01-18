@@ -1,0 +1,152 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jerry Alan | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">Jerry</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header id="hero" class="hero section">
+  <div class="container hero-content reveal">
+    <img src="profilepicedited.JPG" alt="Profile" class="profile-pic">
+    <h1>Jerry Alan</h1>
+    <h2>Front-End Developer & UI/UX Designer</h2>
+    <a href="#contact" class="btn primary-btn">Hire Me</a>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section reveal">
+  <div class="container">
+    <h3 class="section-title">About Me</h3>
+    <p class="center-text">
+      I build modern, responsive, and visually polished web interfaces with a strong
+      focus on usability, performance, and clean design.
+    </p>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section reveal">
+  <div class="container">
+    <h3 class="section-title">Education</h3>
+    <div class="grid-2">
+      <div class="card">
+        <h4>Bsc(Hons) in Software Engineering</h4>
+        <p>University of London</p>
+        <span>2024 – Present</span>
+      </div>
+      <div class="card">
+        <h4>Diploma in IT</h4>
+        <p>UCL</p>
+        <span>2023</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section reveal">
+  <div class="container">
+    <h3 class="section-title">Skills</h3>
+    <div class="skills-grid">
+      <div class="skill"><i class="fab fa-html5"></i><span>HTML5</span></div>
+      <div class="skill"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+      <div class="skill"><i class="fab fa-js"></i><span>JavaScript</span></div>
+      <div class="skill"><i class="fab fa-figma"></i><span>UI/UX</span></div>
+      <div class="skill"><i class="fab fa-git-alt"></i><span>Git</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h3 class="section-title">Projects</h3>
+
+    <div class="grid-2">
+      <div class="card project-card">
+        <img src="ecommerce.jpg" alt="Project">
+        <div class="project-content">
+          <h4>E-Commerce Website</h4>
+          <p>Modern fashion e-commerce website with cart and authentication.</p>
+          <a href="#" class="btn secondary-btn">View Gallery</a>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <img src="finance.jpg" alt="Project">
+        <div class="project-content">
+          <h4>Finance System</h4>
+          <p>Secure web-based financial management system.</p>
+          <a href="#" class="btn secondary-btn">View Gallery</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CV ================= -->
+<section class="section reveal">
+  <div class="container center">
+    <a href="resume.pdf" download class="btn primary-btn">
+      <i class="fas fa-download"></i> Download CV
+    </a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section reveal">
+  <div class="container">
+    <h3 class="section-title">Contact</h3>
+    <p class="center-text"><i class="fas fa-envelope"></i> jerry0987@email.com</p>
+    <p class="center-text"><i class="fas fa-phone"></i> +44 12 123 4567</p>
+
+    <div class="socials">
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>© 2026 Jerry Alan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
